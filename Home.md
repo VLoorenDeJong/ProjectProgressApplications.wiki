@@ -12,3 +12,10 @@ Example code:
  code goes here
  ```
 </details> 
+
+<details>
+<summary>Illustration:</summary>
+
+![image](https://github.com/VLoorenDeJong/ProjectProgressApplications/assets/86979736/237e59eb-f608-4fd3-bb10-0c636862c9a2)
+
+</details> 
