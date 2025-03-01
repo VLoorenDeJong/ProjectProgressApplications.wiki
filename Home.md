@@ -20,7 +20,6 @@ Example code:
 
 </details> 
 
- [[_TOC_]] 
 
 
 #1
