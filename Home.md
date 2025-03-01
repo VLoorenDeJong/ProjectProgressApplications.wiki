@@ -3,6 +3,14 @@ Welcome to the ProjectProgressApplications wiki!
 # item 1
 ## subitem 1
 
+#1
+##1.2
+##1.3
+
+#2
+##2.1
+##2.2
+
 <details>
 <summary>
 Example code:
@@ -22,10 +30,3 @@ Example code:
 
 
 
-#1
-##1.2
-##1.3
-
-#2
-##2.1
-##2.2
