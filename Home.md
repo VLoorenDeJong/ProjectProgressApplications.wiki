@@ -1,2 +1,2 @@
 - [Main Page](Home)
-  - [Startting programming in C# for free](https://github.com/VLoorenDeJong/ProjectProgressApplications/wiki/Startting-programming-in-C%23-for-free)
+  - [Starting programming in C# for free](https://github.com/VLoorenDeJong/ProjectProgressApplications/wiki/Startting-programming-in-C%23-for-free)
