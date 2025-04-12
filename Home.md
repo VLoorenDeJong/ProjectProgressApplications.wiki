@@ -1,3 +1,2 @@
 - [Main Page](Home)
-  - [Subpage 1](Subpage1)
-  - [Subpage 2](Subpage2)
+  - [Startting programming in C# for free](https://github.com/VLoorenDeJong/ProjectProgressApplications/wiki/Startting-programming-in-C%23-for-free)
